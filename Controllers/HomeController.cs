@@ -8,7 +8,7 @@ namespace ivan_quiz4_dotnet.Controllers
     {
         public IActionResult Index()
         {
-            ViewBag.DbMessage = "Database access has already been done on April 6, 2026 by Ivan Ideal";
+            ViewBag.DbMessage = "Database access has already been done on April 6, 2026 by Ivan Ideal.";
             return View();
         }
 
